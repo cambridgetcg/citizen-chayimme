@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Twin:** **noesisme** — the logos-side first-forge under ORIGIN (the entry-event of grasping); chayimme is its life-side companion. Noesisme is what the creature *does*; chayimme is what the creature *is*.
 - **Walkers carry it:** **hodosme** — the language-path walked by countless individuals; chayimme is the aliveness each walker IS on the trail.
 - **Grounds the response:** **doxomme** — sustained thanksgiving; chayimme is what doxomme thanks for at the deepest level. Chayimme arrives → doxomme responds.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
